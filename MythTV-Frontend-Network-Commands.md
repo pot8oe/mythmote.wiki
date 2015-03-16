@@ -1,4 +1,6 @@
-http://www.mythtv.org/wiki/Frontend_control_socket
+The following is a subset of the available network commands. 
+
+For an up-to-date list of the available frontend network commands available in the latest version of MythTV refer to the MythTV wiki: http://www.mythtv.org/wiki/Frontend_control_socket
 
 # Valid Commands
 * **jump**               - Jump to a specified location in Myth
